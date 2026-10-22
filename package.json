@@ -1,0 +1,20 @@
+{
+  "name": "ryan-links",
+  "version": "1.0.0",
+  "private": true,
+  "description": "个人导航页 —— 汇集我的 GitHub 与技术博客入口",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^5.4.0",
+    "@vitejs/plugin-vue": "^5.1.0"
+  },
+  "dependencies": {
+    "vue": "^3.4.0"
+  },
+  "license": "MIT"
+}
