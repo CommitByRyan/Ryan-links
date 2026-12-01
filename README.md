@@ -1,11 +1,11 @@
 # Ryan's Links
 
-个人导航页 —— 汇集我的 GitHub 与技术博客入口。单页应用，Vue 3 + Vite 构建，产物为纯静态文件。
+个人导航页 —— 汇集我的 GitHub、技术博客与项目入口。单页应用，Vue 3 + Vite 构建，产物为纯静态文件。
 
 ## 功能
 
 - 展示个人头像、昵称与一句话简介
-- 以外链卡片形式罗列常用入口（GitHub、技术博客等）
+- 以外链卡片形式罗列常用入口（GitHub、技术博客、Hive 项目等）
 - 玻璃拟态卡片 + 渐变背景，悬停上浮
 
 ## 技术栈
@@ -54,6 +54,7 @@ npm run preview  # 本地预览构建产物
 const links = [
   { text: "🚀 我的 GitHub", url: "https://github.com/CommitByRyan" },
   { text: "📝 我的技术博客", url: "https://commitbyryan.github.io" },
+  { text: "🧩 Hive · 多 Agent 工作台", url: "https://github.com/CommitByRyan/Hive" },
 ];
 ```
 

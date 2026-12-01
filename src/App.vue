@@ -3,6 +3,7 @@
 const links = [
   { text: "🚀 我的 GitHub", url: "https://github.com/CommitByRyan" },
   { text: "📝 我的技术博客", url: "https://commitbyryan.github.io" },
+  { text: "🧩 Hive · 多 Agent 工作台", url: "https://github.com/CommitByRyan/Hive" },
 ];
 
 const profile = {
