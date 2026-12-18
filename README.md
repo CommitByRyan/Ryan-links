@@ -5,7 +5,7 @@
 ## 功能
 
 - 展示个人头像、昵称与一句话简介
-- 以外链卡片形式罗列常用入口（GitHub、技术博客、Hive 项目等）
+- 以外链卡片形式罗列常用入口（GitHub、技术博客、Hive 与 Vibe Motion 模板等）
 - 玻璃拟态卡片 + 渐变背景，悬停上浮
 
 ## 技术栈
@@ -55,6 +55,7 @@ const links = [
   { text: "🚀 我的 GitHub", url: "https://github.com/CommitByRyan" },
   { text: "📝 我的技术博客", url: "https://commitbyryan.github.io" },
   { text: "🧩 Hive · 多 Agent 工作台", url: "https://github.com/CommitByRyan/Hive" },
+  { text: "🎬 Vibe Motion · 通用动效模板", url: "https://github.com/CommitByRyan/vibe-motion-template" },
 ];
 ```
 

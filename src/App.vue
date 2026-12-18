@@ -4,6 +4,7 @@ const links = [
   { text: "🚀 我的 GitHub", url: "https://github.com/CommitByRyan" },
   { text: "📝 我的技术博客", url: "https://commitbyryan.github.io" },
   { text: "🧩 Hive · 多 Agent 工作台", url: "https://github.com/CommitByRyan/Hive" },
+  { text: "🎬 Vibe Motion · 通用动效模板", url: "https://github.com/CommitByRyan/vibe-motion-template" },
 ];
 
 const profile = {
